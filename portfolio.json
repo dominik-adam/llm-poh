@@ -1,0 +1,16 @@
+{
+  "slug": "llm-poh",
+  "title": "llm-poh",
+  "tagline": "LLM Pilot's Operating Handbook: how LLMs work, written like an aircraft manual",
+  "status": "planned",
+  "stack": [
+    "Astro",
+    "MDX",
+    "transformers.js"
+  ],
+  "demo_url": "https://learn.dominikadam.sk",
+  "repo_url": "https://github.com/dominik-adam/llm-poh",
+  "status_key": "llm-poh",
+  "headline_metric": null,
+  "order": 70
+}
